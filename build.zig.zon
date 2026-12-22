@@ -1,0 +1,12 @@
+.{
+    .name = .dynamicLinker,
+    .version = "0.0.0",
+    .fingerprint = 0xb44c60e7d574a7e0,
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
