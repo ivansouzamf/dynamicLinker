@@ -1,7 +1,7 @@
 .{
     .name = .dynamicLinker,
     .version = "0.0.0",
-    .fingerprint = 0xb44c60e7d574a7e0,
+    .fingerprint = 0x49cee06c9e4b8b73,
     .minimum_zig_version = "0.17.0",
     .dependencies = .{},
     .paths = .{
